@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "entries": [
+  {
+   "file": "fzf.json.gz",
+   "name": "fzf",
+   "url": "https://github.com/junegunn/fzf",
+   "anonymized": false,
+   "commits": 3807,
+   "authors": 344,
+   "files": 215,
+   "first": "2013-10-23",
+   "last": "2026-12-15",
+   "bytes": 151013
+  },
+  {
+   "file": "flask.json.gz",
+   "name": "flask",
+   "url": "https://github.com/pallets/flask",
+   "anonymized": false,
+   "commits": 5566,
+   "authors": 858,
+   "files": 643,
+   "first": "2010-04-06",
+   "last": "2026-10-30",
+   "bytes": 228896
+  },
+  {
+   "file": "redis.json.gz",
+   "name": "redis",
+   "url": "https://github.com/redis/redis",
+   "anonymized": false,
+   "commits": 13516,
+   "authors": 982,
+   "files": 3216,
+   "first": "2009-03-22",
+   "last": "2026-12-15",
+   "bytes": 715831
+  },
+  {
+   "file": "postgres.json.gz",
+   "name": "postgres",
+   "url": "https://github.com/postgres/postgres",
+   "anonymized": false,
+   "commits": 66329,
+   "authors": 58,
+   "files": 12791,
+   "first": "1996-07-09",
+   "last": "2026-12-16",
+   "bytes": 4519129
+  }
+ ]
+}
