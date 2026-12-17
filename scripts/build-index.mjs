@@ -8,8 +8,13 @@ import { join } from 'node:path';
 const dir = 'gallery';
 const files = readdirSync(dir)
   .filter((f) => f.endsWith('.json') || f.endsWith('.json.gz'))
-  .filter((f) => f !== 'index.json')
+  .filter((f) => f !== 'index.json' && f !== 'descriptions.json')
   .sort();
+
+const descriptions = JSON.parse(readFileSync(join(dir, 'descriptions.json'), 'utf8'));
+for (const key of Object.keys(descriptions)) {
+  if (!files.includes(key)) throw new Error(`descriptions.json: no file ${key}`);
+}
 
 const entries = [];
 for (const file of files) {
@@ -32,6 +37,8 @@ for (const file of files) {
     first: commits.length ? commits[0].d : '',
     last: commits.length ? commits[commits.length - 1].d : '',
     bytes: statSync(path).size,
+    summary: descriptions[file]?.summary ?? '',
+    watch: descriptions[file]?.watch ?? '',
   });
 }
 

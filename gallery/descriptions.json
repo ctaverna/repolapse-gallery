@@ -1,0 +1,58 @@
+{
+  "awesome.json.gz": {
+    "summary": "A list of lists, not a program: 23 files in all. Its one curator wrote about a third of the 1,209 commits, and 681 people sent the rest.",
+    "watch": "A very small city with a very large crowd of authors."
+  },
+  "book.json.gz": {
+    "summary": "The Rust Programming Language, a book written in Markdown. Chapters are the files, and edits are the commits. One author wrote more than half of the 6,291 commits.",
+    "watch": "A repository with prose, not code."
+  },
+  "django.json.gz": {
+    "summary": "The Django web framework from its first commit in 2005. In February 2013 its test suites were merged into one test tree.",
+    "watch": "Look for the sudden change to the test directory in early 2013."
+  },
+  "django-2013.json.gz": {
+    "summary": "Django during 2013 only. It holds the commit \"Merged regressiontests and modeltests into the test root\" (26 February), and a year of steady work around it.",
+    "watch": "The test directory changes shape in the spring."
+  },
+  "flask.json.gz": {
+    "summary": "The Flask web framework, from its first commit in April 2010. Two maintainers wrote about half of the 5,566 commits, one after the other.",
+    "watch": "The author list: the first one's work fades as the next one's grows."
+  },
+  "fzf-go-rewrite.json.gz": {
+    "summary": "Three months of fzf around the commit \"Rewrite fzf in Go\" (2 January 2015). Before it the project was a Ruby script with a gem file. After it, Go files appear.",
+    "watch": "The moment the Ruby files give way to Go."
+  },
+  "fzf.json.gz": {
+    "summary": "The fuzzy finder fzf, from 2013 to today. Four in five of its 3,807 commits are by its creator.",
+    "watch": "One author far ahead of all the others."
+  },
+  "gitignore.json.gz": {
+    "summary": "GitHub's collection of .gitignore templates. It is not a program: each file is one language or tool. 1,721 people have sent changes to 325 files.",
+    "watch": "Many authors, each leaving a small mark."
+  },
+  "jquery.json.gz": {
+    "summary": "jQuery from its start in 2006. Its first author wrote the most commits (1,714). In 2013 the sources were converted to AMD modules (\"AMD-ify jQuery sources\").",
+    "watch": "The source directory is reorganised twice: in 2007 and in 2013."
+  },
+  "ohmyzsh.json.gz": {
+    "summary": "A framework of shell plugins and themes, from 2009. 1,235 files, mostly small plugins, and 2,887 authors. Two people wrote nearly the same number of commits (1,457 and 1,410).",
+    "watch": "A wide city of many small buildings."
+  },
+  "postgres.json.gz": {
+    "summary": "PostgreSQL, 66,329 commits from July 1996, when the first commit is the \"Postgres95 1.01 Distribution - Virgin Sources\". Only 58 author names appear.",
+    "watch": "The longest history here. It takes the longest to load."
+  },
+  "react-first-years.json.gz": {
+    "summary": "React from its first public commit in May 2013 to the end of 2015: 6,003 commits and 627 authors.",
+    "watch": "How quickly a young project gathers people."
+  },
+  "redis-2025.json.gz": {
+    "summary": "Redis during 2025 only. On 2 April the directory \"modules/vector-sets/\" is added, with 1,962 files in the window.",
+    "watch": "A new module arrives as a whole directory."
+  },
+  "redis.json.gz": {
+    "summary": "Redis from 2009. Its creator appears under two names (6,153 and 1,061 commits), far ahead of everyone else.",
+    "watch": "The creator's name at the top, twice."
+  }
+}
