@@ -7,6 +7,8 @@ const PLAYER_ORIGIN = new URL(PLAYER).origin;
 const frame = document.getElementById('player');
 const cards = document.getElementById('cards');
 const nowText = document.getElementById('now-text');
+const nowSummary = document.getElementById('now-summary');
+const nowWatch = document.getElementById('now-watch');
 const nowFull = document.getElementById('now-full');
 const nowRepo = document.getElementById('now-repo');
 const errorBox = document.getElementById('error');
@@ -48,6 +50,8 @@ function select(index, { play = true } = {}) {
     li.firstElementChild.setAttribute('aria-pressed', i === index ? 'true' : 'false');
   });
   nowText.textContent = `${entry.name}: ${describe(entry)}`;
+  nowSummary.textContent = entry.summary;
+  nowWatch.textContent = entry.watch ? `Watch for: ${entry.watch}` : '';
   nowFull.href = playerUrl(entry, false);
   nowFull.hidden = false;
   if (/^https:\/\//.test(entry.url)) {
