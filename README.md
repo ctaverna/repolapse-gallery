@@ -6,7 +6,9 @@ Each entry is a JSON file in `gallery/`, made with `repolapse export --json`. Th
 the file and plays the city. Nothing here is a service: it is a folder of files, a page and a few
 checks.
 
-Status: planning. The export format and the web player are not released yet.
+The catalog page is `index.html`: a list of entries and the
+[web player](https://ctaverna.github.io/repolapse/play/) embedded in the page. `gallery/index.json`
+is made by `node scripts/build-index.mjs`; run it after adding or changing a file.
 
 ## What an entry must follow
 
