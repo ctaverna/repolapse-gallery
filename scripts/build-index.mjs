@@ -26,9 +26,11 @@ for (const file of files) {
     throw new Error(`${file}: not a repolapse history file, version 1`);
   }
   const commits = h.commits;
+  const d = descriptions[file] ?? {};
   entries.push({
     file,
-    name: h.source?.name ?? file,
+    // The title from descriptions.json is the name shown in the list.
+    name: d.title ?? h.source?.name ?? file,
     url: h.source?.url ?? '',
     anonymized: h.anonymized === true,
     commits: commits.length,
@@ -37,8 +39,13 @@ for (const file of files) {
     first: commits.length ? commits[0].d : '',
     last: commits.length ? commits[commits.length - 1].d : '',
     bytes: statSync(path).size,
-    summary: descriptions[file]?.summary ?? '',
-    watch: descriptions[file]?.watch ?? '',
+    summary: d.summary ?? '',
+    watch: d.watch ?? '',
+    // Optional replay settings: the player starts the story with these.
+    ...(d.style ? { style: d.style } : {}),
+    ...(d.scenery ? { scenery: d.scenery } : {}),
+    ...(d.hud ? { hud: d.hud } : {}),
+    ...(d.duration ? { duration: d.duration } : {}),
   });
 }
 

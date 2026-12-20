@@ -27,7 +27,6 @@ jobs:
       - name: Assemble the site
         run: |
           mkdir _site
-          cp index.html style.css catalog.js _site/
           cp -r gallery _site/gallery
           rm -f _site/gallery/.gitkeep
       - uses: actions/configure-pages@v5

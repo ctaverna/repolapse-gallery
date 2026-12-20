@@ -1,58 +1,98 @@
 {
-  "awesome.json.gz": {
-    "summary": "A list of lists, not a program: 23 files in all. Its one curator wrote about a third of the 1,209 commits, and 681 people sent the rest.",
-    "watch": "A very small city with a very large crowd of authors."
+  "bitcoin-2009-2012.json.gz": {
+    "title": "Bitcoin, 2009-2012: from one author to a community",
+    "style": "petri", "scenery": "motion,life", "duration": 40,
+    "summary": "The first three and a half years of Bitcoin, from the first commit on 30 August 2009 to the end of 2012: 3,468 commits and 143 author names. The creator's commits appear under three names (sirius-m, s_nakamoto and Satoshi Nakamoto), so they show as separate colonies. The last commit of s_nakamoto is on 15 December 2010.",
+    "watch": "One colony in 2009 and 2010, then a crowd from spring 2011. On 23 April 2011 the files move into src/, and on 20 October 2012 the leveldb directory arrives in one commit."
   },
-  "book.json.gz": {
-    "summary": "The Rust Programming Language, a book written in Markdown. Chapters are the files, and edits are the commits. One author wrote more than half of the 6,291 commits.",
-    "watch": "A repository with prose, not code."
+  "vim-2019-2023.json.gz": {
+    "title": "Vim, 2019-2023: one maintainer, then hundreds of authors",
+    "style": "petri", "duration": 20,
+    "summary": "Vim from 2019 to 2023: 9,664 commits and 351 author names. Until March 2021 nearly every commit has the same author, Bram Moolenaar. From April 2021 patches carry the names of the people who wrote them: 30 authors in the second quarter of 2021, 117 in the third quarter of 2023. Bram's last commit is on 8 July 2023.",
+    "watch": "The single colony splitting into many in spring 2021. Commit subjects read \"patch 8.2.NNNN\", then \"patch 9.0.NNNN\"."
   },
-  "django.json.gz": {
-    "summary": "The Django web framework from its first commit in 2005. In February 2013 its test suites were merged into one test tree.",
-    "watch": "Look for the sudden change to the test directory in early 2013."
+  "cpython-1990-2000.json.gz": {
+    "title": "Python, 1990-2000: ten years from Guido to a team",
+    "style": "treemap", "duration": 30,
+    "summary": "The first ten years of Python: 15,681 commits from 9 August 1990 to the end of 2000. Guido van Rossum wrote about half of them. The top-level folders Lib, Modules, Objects, Parser, Python, Doc, Demo and Tools exist by the end of 1991 and are still there at the end. The history was converted from older version control systems, with the original dates.",
+    "watch": "The folders growing from 291 files (end of 1991) to 2,691 (end of 2000), and the number of authors rising from 10 in 1999 to 32 in 2000. Python 2.0 is released on 16 October 2000."
   },
-  "django-2013.json.gz": {
-    "summary": "Django during 2013 only. It holds the commit \"Merged regressiontests and modeltests into the test root\" (26 February), and a year of steady work around it.",
-    "watch": "The test directory changes shape in the spring."
+  "redis-2009-2021.json.gz": {
+    "title": "Redis, 2009-2021: how one person's project became a team's",
+    "style": "petri", "duration": 30,
+    "summary": "Redis from its first commit on 22 March 2009 to the end of 2021: 10,791 commits and 642 author names. The creator, who appears as antirez and as Salvatore Sanfilippo, writes 93% of the commits in 2009, 66% in 2019 and 38% in 2020. His last commit is on 25 June 2020, and he has none in 2021.",
+    "watch": "One large colony slowly sharing the map with others, until it is gone. Releases: 2.0 (3 September 2010), 3.0 (1 April 2015), 5.0 (17 October 2018), 6.0 (30 April 2020)."
   },
-  "flask.json.gz": {
-    "summary": "The Flask web framework, from its first commit in April 2010. Two maintainers wrote about half of the 5,566 commits, one after the other.",
-    "watch": "The author list: the first one's work fades as the next one's grows."
+  "node-2015-2018.json.gz": {
+    "title": "Node.js, 2015-2018: two projects become one, and 2,000 authors arrive",
+    "style": "skyline", "duration": 30,
+    "summary": "Node.js from January 2015 to the end of 2018, after the io.js line was merged back: 14,669 commits, 2,094 author names and 30,705 files at the end. The branch v0.12 is merged on 5 January 2015, and v4.0.0 follows on 8 September 2015.",
+    "watch": "The crowd of authors: 294 in 2015, 564 in 2016, 872 in 2017. Major releases arrive about every six months (v6 in April 2016, v8 in May 2017, v10 in April 2018)."
   },
-  "fzf-go-rewrite.json.gz": {
-    "summary": "Three months of fzf around the commit \"Rewrite fzf in Go\" (2 January 2015). Before it the project was a Ruby script with a gem file. After it, Go files appear.",
-    "watch": "The moment the Ruby files give way to Go."
+  "react-2016-2019.json.gz": {
+    "title": "React, 2016-2019: a new reconciler, then Hooks",
+    "style": "skyline", "duration": 30,
+    "summary": "React from 2016 to 2019, the years after the first public ones: 6,692 commits and 908 author names. The package react-reconciler appears on 11 October 2017, the first hooks implementation is committed on 29 October 2018, and react-devtools-shared appears on 13 August 2019.",
+    "watch": "In April 2019 the history jumps to 548 commits in a single month, many of them work on the DevTools."
   },
-  "fzf.json.gz": {
-    "summary": "The fuzzy finder fzf, from 2013 to today. Four in five of its 3,807 commits are by its creator.",
-    "watch": "One author far ahead of all the others."
+  "react-2019-2021.json.gz": {
+    "title": "React, 2019-2021: Hooks settle in and the tree more than doubles",
+    "style": "petri", "duration": 30,
+    "summary": "React from 2019 to 2021: 4,140 commits and 348 author names. Hooks ship in 16.8 (5 February 2019). On 9 April 2020 forked copies of the reconciler modules are added, and v17 follows on 20 October 2020. The tree grows from 1,060 files to 2,394.",
+    "watch": "A small group of authors, with colonies that stay close together."
   },
-  "gitignore.json.gz": {
-    "summary": "GitHub's collection of .gitignore templates. It is not a program: each file is one language or tool. 1,721 people have sent changes to 325 files.",
-    "watch": "Many authors, each leaving a small mark."
+  "git-2005-2006.json.gz": {
+    "title": "Git, 2005-2006: the first two years of the tool you use every day",
+    "style": "petri", "duration": 20,
+    "summary": "The first two years of Git, from its first commit on 7 April 2005 (\"Initial revision of git, the information manager from hell\", by Linus Torvalds) to the end of 2006: 7,631 commits and 211 author names. Junio C Hamano's first commit is on 13 April 2005, and by the end of that year he has 1,285 commits against 680 by Linus. Version 1.0.0 is tagged on 21 December 2005.",
+    "watch": "The first weeks: 279 commits in the first 24 days, and the first commit by Junio six days after the start."
   },
-  "jquery.json.gz": {
-    "summary": "jQuery from its start in 2006. Its first author wrote the most commits (1,714). In 2013 the sources were converted to AMD modules (\"AMD-ify jQuery sources\").",
-    "watch": "The source directory is reorganised twice: in 2007 and in 2013."
+  "sqlite.json.gz": {
+    "title": "SQLite, 2000-2026: 26 years, 39 authors and a skyscraper of tests",
+    "style": "skyline", "scenery": "traffic,weather", "duration": 45,
+    "summary": "All of SQLite, from its first commit on 29 May 2000: 33,535 commits, 2,329 files and only 39 author names, which are user names such as drh and dan. The history has no sudden jumps: every year since 2004 has at least 600 commits.",
+    "watch": "The test directory is a skyscraper next to everything else: 1,331 of the 2,329 files, against 663 in ext, 154 in src and 96 in tool. The code that is tested is the low building next to it."
   },
-  "ohmyzsh.json.gz": {
-    "summary": "A framework of shell plugins and themes, from 2009. 1,235 files, mostly small plugins, and 2,887 authors. Two people wrote nearly the same number of commits (1,457 and 1,410).",
-    "watch": "A wide city of many small buildings."
+  "free-programming-books-2013-2014.json.gz": {
+    "title": "free-programming-books, 2013-2014: 566 authors, 37 files, no code",
+    "style": "petri", "duration": 30,
+    "summary": "A list of links to free books, with no code. From its first commit on 10 October 2013 to the end of 2014: 2,800 commits, 566 author names and just 37 files. The first month alone has 686 commits.",
+    "watch": "A handful of files and a huge crowd of authors."
   },
-  "postgres.json.gz": {
-    "summary": "PostgreSQL, 66,329 commits from July 1996, when the first commit is the \"Postgres95 1.01 Distribution - Virgin Sources\". Only 58 author names appear.",
-    "watch": "The longest history here. It takes the longest to load."
+  "progit2.json.gz": {
+    "title": "Pro Git, 2014-2026: the life of a book that gets finished",
+    "style": "treemap", "duration": 30,
+    "summary": "The second edition of the Pro Git book, written in AsciiDoc text files: 2,912 commits and 336 author names from January 2014 to May 2026. The work is concentrated in the first years: 781 commits in 2014, 17 in 2025.",
+    "watch": "A repository that is finished: activity slows down year after year."
   },
-  "react-first-years.json.gz": {
-    "summary": "React from its first public commit in May 2013 to the end of 2015: 6,003 commits and 627 authors.",
-    "watch": "How quickly a young project gathers people."
+  "peps-2016-2020.json.gz": {
+    "title": "Python PEPs, 2016-2020: how a language decides, one document at a time",
+    "style": "petri", "scenery": "life,motion", "duration": 30,
+    "summary": "The Python Enhancement Proposals, one document per decision about the language, from 2016 to 2020: 2,592 commits and 321 author names. The authors per year grow from 52 in 2016 to 129 in 2019.",
+    "watch": "A repository of documents, not code: each file is a proposal."
   },
-  "redis-2025.json.gz": {
-    "summary": "Redis during 2025 only. On 2 April the directory \"modules/vector-sets/\" is added, with 1,962 files in the window.",
-    "watch": "A new module arrives as a whole directory."
+  "kubernetes-2014-2015.json.gz": {
+    "title": "Kubernetes, 2014-2015: from the first commit to 1.0 in thirteen months",
+    "style": "treemap", "duration": 30,
+    "summary": "Kubernetes from its first commit on 6 June 2014 (by Joe Beda) to the end of 2015: 22,669 commits, 712 author names and 6,264 files. Version 1.0.0 is tagged on 10 July 2015. A bot, k8s-merge-robot, is the most frequent author.",
+    "watch": "The pace: 18,248 commits in 2015 alone, and the tree tripling from 2,092 files (end of 2014) to 6,264."
   },
-  "redis.json.gz": {
-    "summary": "Redis from 2009. Its creator appears under two names (6,153 and 1,061 commits), far ahead of everyone else.",
-    "watch": "The creator's name at the top, twice."
+  "freecodecamp-2018-2019.json.gz": {
+    "title": "freeCodeCamp, 2018-2019: 943 files become 36,423 in one month",
+    "style": "skyline", "duration": 30,
+    "summary": "freeCodeCamp from July 2018 to the end of 2019: 9,850 commits and 3,333 author names. In October 2018 the repository goes from 943 files (30 September) to 36,423 (31 October), with 1,651 commits and 791 authors in that month, many of them small edits to pages named index.md. By the end of 2019 it is down to 9,377 files.",
+    "watch": "A city that grows almost forty times in a month and then loses three quarters of its buildings."
+  },
+  "terraform-2016-2017.json.gz": {
+    "title": "Terraform, 2016-2017: 2,000 provider files leave the repository in days",
+    "style": "skyline", "duration": 30,
+    "summary": "Terraform from July 2016 to mid July 2017: 8,865 commits and 764 author names. The directory builtin/providers holds the providers inside the repository: 1,631 files at the end of 2016 and 2,308 in May 2017. In mid June 2017 it drops to 13, when the providers move to their own repositories.",
+    "watch": "The providers growing for a year, then leaving in a few days."
+  },
+  "postgres-1996-2005.json.gz": {
+    "title": "PostgreSQL, 1996-2005: ten years of steady growth with 28 authors",
+    "style": "treemap", "duration": 30,
+    "summary": "The first ten years of PostgreSQL, from the commit \"Postgres95 1.01 Distribution - Virgin Sources\" on 9 July 1996 to the end of 2005: 21,738 commits, 28 author names and 2,831 files. Bruce Momjian (9,366 commits) and Tom Lane (5,659) write most of it.",
+    "watch": "Steady growth with very few authors: 1,007 files at the end of 1996, 2,378 at the end of 2000, 2,831 at the end of 2005."
   }
 }
